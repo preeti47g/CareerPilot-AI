@@ -1,0 +1,53 @@
+Preetishree Bhowmik
+preetishreebhowmik@gmail.com — +91 8944816839 — Kolkata, West Bengal — Github Profile
+Education
+B.T ech in Computer Science and Engineering2022–2026
+B.P. Poddar Institute of Management and Technology, MAKAUT University
+CGPA: 7.94/10 (till 7th Semester)
+Higher Secondary (CBSE - XII) 2022
+Kendriya Vidyalaya Raiganj 74%
+Secondary (CBSE - X) 2020
+Sarada Vidya Mandir 86%
+Research Publication
+A. Kumari, P . Bhowmik, S. Poddar, R. Debnath, A. Dutta, R. Majumder, and R. K. Pal, “QIACO-
+VQSF: A Hybrid Classical–Quantum ACO F ramework for the T ravelling Salesman Problem,” accepted
+for presentation at the IEEE Computer Society Annual Symposium on VLSI (ISVLSI 2026), 2026.Research
+Paper
+•Explored quantum-inspired search mechanisms and probabilistic state representations for combinatorial optimization.
+•Investigated hybrid optimization approaches combining classical metaheuristics with quantum-inspired techniques.
+•Interested in applications of quantum computing and intelligent optimization in VLSI design automation and large-scale
+engineering problems.
+Projects
+AI-Powered Coding Assistant (Coder Buddy)Project Link
+•Developed a multi-agent AI system using LangGraph that converts natural language prompts into complete software
+projects.
+•Automated planning, architecture design, and code generation workflows.
+Hospital Management SystemSource Code — Live Demo
+•Developed a role-based web application (Admin, Doctor, Patient, Receptionist) improving hospital workflows with 30%
+faster appointment handling.
+•Built and deployed 10+ dashboards and forms with secure authentication and role-specific access.
+•Hosted the application on Render for scalable cloud deployment.
+Experience
+AI & Cloud Intern — IBM SkillsBuild (Edunet F oundation)Jul–Aug 2025
+•Developed an AI-based interview training system to simulate real interview scenarios.
+•Enabled personalized practice with dynamic questions and structured response guidance.
+•Delivered as a secure, fully functional cloud-based application.
+Machine Learning & AI Intern — HyprDevsJul–Aug 2025
+•Completed four end-to-end ML projects: classification, regression, clustering, and deep learning.
+•Delivered clean, well-documented Jupyter notebooks and visualizations.
+•Successfully met all project milestones within deadlines.
+Technical Skills
+•Programming Languages:Java, Python
+•Core Concepts:OOPS, DBMS
+•Database:MySQL
+•T ools:VS Code, GitHub
+Soft Skills
+•Effective time management and communication skills
+•Punctual and professionally disciplined
+•Collaborative team player with strong interpersonal and adaptive skills
+•Languages Known:English, Bengali, Hindi
+Achievements
+•Participated in Smart India Hackathon for two consecutive years (2023 and 2024) as a team member.
+•Secured final round selection in CodeBee, the annual college techfest coding competition in 2023.
+•Participated in Adobe India Hackathon 2025.
+1
